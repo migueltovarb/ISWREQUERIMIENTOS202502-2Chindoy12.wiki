@@ -1,70 +1,11 @@
-A continuación se presenta el índice estructurado del proyecto, en el cual se encontraran los temas que se van abordar para el proyecto.
+El presente proyecto documenta el desarrollo de un Sistema de Consultas Veterinarias, elaborado en la materia Ingeniería de Requisitos durante el segundo semestre del año 2025.
 
-## 1. Introducción
-### 1.1 Propósito
-### 1.2 Convenciones del documento
-### 1.3 Audiencia y Sugerencias de Lectura
-### 1.4 Alcance del Producto
-### 1.5 Referencias
-## 2. Descripción general
-### 2.1 Perspectiva del Producto
-### 2.2 Funciones del Producto
-### 2.3 Clases y Características de Usuarios
-### 2.4 Entorno Operativo
-### 2.5 Restricciones de Diseño e Implementación
-### 2.6 Documentación del usuario
-### 2.7 Suposiciones y Dependencias
-## 3. Requisitos de interfaces externas
-### 3.1 Interfaces de usuario
+Autor: Jaider Julian Chindoy
+Correo institucional: jaider.chindoy@campusucc.edu.co
+Programa: Ingeniería de Software – Universidad Cooperativa de Colombia, Campus Pasto.
 
-### Interfaz 1: Iniciar sesión en el sitio web
+Este repositorio contiene la documentación completa del Sistema de Gestión de Consultas veterinarias (SGCM), una solución diseñada para administrar de forma eficiente la programación de citas para mascotas. El software permite la gestión integral de usuarios (clientes, veterinarios y administrador), la consulta de disponibilidad por tipo y fecha, el agendamiento de citas, la administración de horarios y el envío automatizado de recordatorios y notificaciones. Toda la documentación se encuentra organizada siguiendo las fases formales de la Especificación de Requisitos de Software (SRS).
 
-### Interfaz 2: Panel del Administrador
+## Resumen del Sistema
 
-### Interfaz 3: Panel del Veterinario
-
-### Interfaz 4: Portal del Cliente
-
-### Interfaz 5: Agenda de Recepcionista
-
-### Interfaz 6: Formulario de Registro de Historia
-
-### Interfaz 7: Vista Móvil (Cliente)
-
-### 3.2 Interfaz de Hardware
-### 3.3 Interfaz de software
-### 3.4 Interfaz de Comunicación
-## 4. Características
-### 4.1 Módulo de Gestión de Usuarios y Autenticación
-### 4.2 Módulo de Gestión de Mascotas
-### 4.3 Módulo de Gestión de Citas
-### 4.4 Módulo de Vacunación y Certificados
-### 4.5 Módulo de Recordatorios y Notificaciones
-### 4.6 Módulo de Administración e Informes
-## 5. Requisitos no funcionales
-### 5.1 Objetivos de negocio
-### 5.2 Objetivo de negocio
-### 5.3 Restricciones de negocio
-### 5.4 Restricciones de tecnología
-### 5.5 ASR (Requerimientos Arquitectónicamente Significativos)
-### 5.6 Escenarios de calidad
-
-### EC001 - Consulta de Historial Médico
-
-### EC002 - Agendado de Citas
-
-### EC003 - Escalabilidad de Usuarios Concurrentes
-
-### EC004 - Generación de Certificados
-
-### EC005 - Integración con Servicio de Correo Electrónico
-
-### EC006 - Modificación de tipos de cita
-
-### EC007 - Procesamiento de Recordatorios Masivos
-
-### EC008 - Validación de conflictos de horario
-
-### 5.7 Resumen de atributos de calidad
-
-Este índice sirve como guía estructurada del proyecto y facilita la navegación entre secciones técnicas y funcionales del sistema.
+El Sistema de Gestión de Citas Médicas (SGCM) es una aplicación web orientada a optimizar la interacción entre pacientes, médicos y administradores dentro de una institución de salud. El sistema permite a los pacientes registrarse, autenticarse, consultar disponibilidad médica y programar sus citas de manera sencilla y segura. Los veterinarios pueden administrar sus horarios, actualizar su agenda y visualizar las citas agendadas. El administrador puede gestionar información de usuarios, disponibilidad y configuración general del sistema. El SGCM incorpora mecanismos de autenticación, validación de horarios, control de permisos según rol y trazabilidad de las operaciones críticas para garantizar la seguridad, integridad y consistencia de los datos administrados.
