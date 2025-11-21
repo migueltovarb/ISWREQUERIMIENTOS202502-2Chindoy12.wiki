@@ -1,4 +1,4 @@
-A continuación se presenta el índice estructurado del proyecto, siguiendo una organización formal y tradicional propia de la Ingeniería de Software.
+A continuación se presenta el índice estructurado del proyecto, en el cual se encontraran los temas que se van abordar para el proyecto.
 
 ## 1. Introducción
 ### 1.1 Propósito
